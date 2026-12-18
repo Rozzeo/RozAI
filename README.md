@@ -1,0 +1,45 @@
+# AI Setup Advisor
+
+**Not sure how AI could actually help you? This asks you a few simple questions, then tells you.**
+
+## What is it?
+
+A short conversation with Claude (or ChatGPT) that ends with a personal plan.
+
+You answer a few easy questions about your work: what you do, what eats your time, and which apps you use every day. Then you get:
+
+- **A handful of ideas** for how AI can save you time, starting with the ones worth the most to you.
+- **Simple steps** to set up the best three, in the assistant you already use.
+- **Three small things you can try this week**, sized to the time you actually have.
+
+## How does it work?
+
+1. Start a chat and say something like *"How could AI help me at work?"*
+2. Answer four short rounds of questions. It takes about 10 minutes.
+3. Read your plan, and try the first step the same day.
+
+You don't need to know anything technical. "I don't know", "skip" and "just pick for me" are all fine answers. If you're technical, it notices and goes deeper.
+
+## Why use it?
+
+Most AI advice is generic: "Use AI to write emails!" This starts from *your* week, *your* tools and *your* limits, such as your company's rules or your budget.
+
+It's also honest about what it doesn't know:
+
+- **It checks before it recommends.** AI tools change every month, so it looks up what's available today instead of relying on old knowledge.
+- **It never makes things up.** If it suggests a free project online, it shows you where it lives, how popular it is, and when someone last worked on it.
+- **Nothing happens without you.** It won't install, connect or sign up for anything unless you say yes.
+
+## How do I get it?
+
+- **In the Claude app:** download this folder as a zip and add it as a skill, if your account allows it.
+- **In ChatGPT:** open the `SKILL.md` file, copy everything under the first few lines, and paste it at the start of a new chat. Turn on web search so it can check things.
+- **In Claude Code:** copy the `skills/ai-setup-advisor` folder into `~/.claude/skills/`.
+
+## One friendly warning
+
+If the plan suggests a tool made by someone else, take a minute to look at it before you add it. It's like installing an app: worth knowing who made it and what it can see.
+
+---
+
+Made by Roza Bass · Free to use and share (MIT license)
