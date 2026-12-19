@@ -33,7 +33,7 @@ It's also honest about what it doesn't know:
 ## How do I get it?
 
 - **In the Claude app:** download the file `ai-setup-advisor.skill` from this page and add it as a skill, if your account allows it.
-- **In ChatGPT:** open `skills/ai-setup-advisor/SKILL.md`, copy everything under the first few lines, and paste it at the start of a new chat. Turn on web search so it can check things.
+- **In ChatGPT:** open `skills/ai-setup-advisor/SKILL.md`, copy everything under the first few lines, then add the text of `skills/ai-setup-advisor/references/sources.md` below it, and paste both at the start of a new chat. Turn on web search so it can check things.
 - **In Claude Code:** copy the `skills/ai-setup-advisor` folder into `~/.claude/skills/`.
 
 ## One friendly warning
