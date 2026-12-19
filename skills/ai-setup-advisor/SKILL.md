@@ -44,6 +44,22 @@ After Round 4, ask no more questions. Research, then deliver the plan.
 - GitHub projects: search live (GitHub search, web search, or a GitHub connector). For every repo you recommend, show its link, star count, date of the last commit, license and one line on what it does for this person. Never invent a repo, a star count or a feature. If live search is not available, give 2–3 ready-made GitHub search queries instead of repo names.
 - Stars are a signal, not proof. Prefer repos with a commit in the last 12 months, a clear license, a README that matches the task and few open security issues. Flag anything with no license, no recent activity or that needs broad permissions.
 - Before suggesting anyone install a third-party skill, plugin, MCP server or script, tell them to read its files first: these run with their permissions.
+
+### Where to look, in this order
+
+1. The assistant's own directory first: the built-in connector, plugin or skill list, or the official marketplace. An official option beats any GitHub project.
+2. Official registries and vendor repos: the MCP Registry and reference servers (github.com/modelcontextprotocol), Anthropic's skills and plugin repos (github.com/anthropics/skills, github.com/anthropics/claude-plugins-official), and the vendor's own MCP server (for example github.com/github/github-mcp-server).
+3. Curated lists, to find candidates only: punkpeye/awesome-mcp-servers, wong2/awesome-mcp-servers, VoltAgent/awesome-agent-skills, sickn33/antigravity-awesome-skills, hashgraph-online/awesome-ai-plugins. A listing is not a recommendation: open the repo itself and check it as above.
+
+Lists move and repos get archived. Re-check every source at run time and skip any that is archived or stale.
+
+### How to pick the best fit
+
+- Fewer is better. Every connector, MCP server and skill takes up the assistant's context and can make it less accurate. Recommend at most 3 per idea and remove the ones that overlap.
+- Match how their assistant connects. Web and desktop chat apps usually take remote (hosted URL) connectors. Coding agents like Claude Code, Cursor or Codex can also run local servers (npx, uvx, Docker). Never suggest a local server to a no-code user.
+- Prefer official or vendor-maintained over third-party wrappers. They usually handle sign-in and security better.
+- Prefer read-only or limited-permission modes when the tool offers them, especially for work data.
+- For a technical person who installs MCP servers or skills from GitHub, suggest scanning them first with a scanner such as Snyk Agent Scan (github.com/invariantlabs-ai/mcp-scan). Verify it is still maintained before naming it.
 - Respect their limits from Round 3: no tool that breaks their company policy, budget or privacy rules. If a great idea needs something they cannot use, say so and give the closest allowed option.
 - Nothing is installed, connected, sent or bought without the person's explicit yes.
 
